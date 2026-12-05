@@ -1,0 +1,22 @@
+# Environment variables (NEVER commit real keys)
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
